@@ -52,9 +52,25 @@ Understanding product team needs and mapping workflow friction
 ### Auditing the system landscape
 Mapped out every touchpoint where designers and developers interacted with the design system, identifying gaps across documentation, design assets, and codebases.
 
+<figure class="case-figure">
+  <a href="/assets/images/projects/cms-design-system-design-audit.jpeg" target="_blank" rel="noopener">
+    <img src="/assets/images/projects/cms-design-system-design-audit.jpeg" alt="Spreadsheet auditing tooltips across CMS products, with one row per product listing its URL, a screenshot, the type of content, what triggers the tooltip, and how it looks." loading="lazy">
+    <span class="visually-hidden">(opens full size in a new tab)</span>
+  </a>
+  <figcaption>One of our component audits: how each CMS product had built and styled tooltips, side by side.</figcaption>
+</figure>
+
 ### Stakeholder and contractor engagement
 
 Conducted qualitative discovery sessions with CMS leadership and external contractor product teams.
+
+<figure class="case-figure">
+  <a href="/assets/images/projects/cms-design-system-venn-diagram.jpeg" target="_blank" rel="noopener">
+    <img src="/assets/images/projects/cms-design-system-venn-diagram.jpeg" alt="Venn diagram of sticky notes sorting design system goals into internal and external needs. The overlap includes having a single source of truth, making the doc sites easier to update, and more transparency between the core team and the rest of the design system." loading="lazy">
+    <span class="visually-hidden">(opens full size in a new tab)</span>
+  </a>
+  <figcaption>Workshop output sorting design system goals into internal needs and product team needs. Shared goals, like a single source of truth, landed in the overlap.</figcaption>
+</figure>
 
 ### Community building and observational audits
 

@@ -67,8 +67,24 @@ Helped transition the program's public identity from the technical acronym "NSF 
 ### Guided "How to apply" experience
 Restructured complex multi-step application requirements into an intuitive, step-by-step digital journey with plain-language eligibility checklists.
 
+<figure class="case-figure narrow">
+  <a href="/assets/images/projects/seedfund-apply.png" target="_blank" rel="noopener">
+    <img src="/assets/images/projects/seedfund-apply-preview.png" alt="The “How to apply” page, showing a vertical timeline of numbered steps from seeing what NSF funds through registering a company, each with a short plain-language description and timing." loading="lazy">
+    <span class="visually-hidden">(opens full size in a new tab)</span>
+  </a>
+  <figcaption>The "How to apply" timeline breaks the Phase I process into numbered steps, each with a plain-language summary and when it happens.</figcaption>
+</figure>
+
 ### Visual storytelling and human-centered content
 Integrated real founder spotlights, photo stories, and startup portfolio showcases to illustrate the diverse range of industries and entrepreneurs funded by NSF.
+
+<figure class="case-figure">
+  <a href="/assets/images/projects/seedfund-portfolio.png" target="_blank" rel="noopener">
+    <img src="/assets/images/projects/seedfund-portfolio.png" alt="Portfolio page for the Advanced Manufacturing topic, listing its NSF program director and featured funded companies, with links to related subtopics." loading="lazy">
+    <span class="visually-hidden">(opens full size in a new tab)</span>
+  </a>
+  <figcaption>Portfolio pages connect each technology area to its program director and the companies NSF has funded in it.</figcaption>
+</figure>
 
 ### Front-end implementation
 Wrote clean HTML/CSS layouts, integrated front-end components, and optimized responsive mobile performance to ensure the site met modern web standards.  
