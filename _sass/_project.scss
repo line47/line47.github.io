@@ -135,3 +135,53 @@
     }
 
 }
+
+// Case study figures
+//   figure.case-figure          screenshot or artifact at the width of the text column
+//   figure.case-figure.narrow   tall screenshot, centered at a readable width
+.layout-project .main-content figure.case-figure {
+    float: none;
+    max-width: none;
+    margin: $spacer-4 0 $spacer-5;
+    padding: 0;
+    border: 0;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        border: 1px solid rgba(55, 50, 62, 0.15);
+        box-shadow: 0 12px 30px rgba(55, 50, 62, 0.06);
+    }
+
+    figcaption {
+        max-width: 40rem;
+        margin-top: $spacer-1;
+        font-family: $font-main-header;
+        font-size: 0.9rem;
+        font-weight: 400;
+        line-height: 1.45;
+        color: #57525e;
+    }
+
+    a {
+        display: block;
+        cursor: pointer;
+
+        &:hover img {
+            border-color: $color-accent;
+        }
+
+        &:focus-visible {
+            outline: 3px solid $color-accent3;
+            outline-offset: 3px;
+        }
+    }
+
+    &.narrow {
+        max-width: 26rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

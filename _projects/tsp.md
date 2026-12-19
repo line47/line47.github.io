@@ -37,6 +37,14 @@ The Thrift Savings Plan (TSP) is the primary retirement savings and investment p
 ### Challenge
 The agency faced challenges maintaining an accessible, user-centric website while relying heavily on rigid update workflows. Complex financial and retirement content was difficult for participants to navigate, and the internal team lacked structured frameworks for listening to user feedback, executing iterative updates, and measuring outcomes.
 
+<figure class="case-figure">
+  <a href="/assets/images/projects/tsp-old.png" target="_blank" rel="noopener">
+    <img src="/assets/images/projects/tsp-old-preview.jpg" alt="The old Thrift Savings Plan homepage, with a login form, a large promotional banner, and dense columns of links." loading="lazy">
+    <span class="visually-hidden">(opens full size in a new tab)</span>
+  </a>
+  <figcaption>The TSP homepage before the redesign. A login form, a promotional banner, and dozens of links competed for attention.</figcaption>
+</figure>
+
 ### Stakeholder alignment
 As an 18F Innovation Specialist, my approach went beyond delivering static UI updates. I structured a strategy centered on coaching and capability building—modernizing the site using federal web standards while equipping the agency's internal team to take long-term ownership over their digital product. 
 
@@ -67,8 +75,24 @@ Integrated the U.S. Web Design System (USWDS) to elevate site aesthetics, establ
 ### Information architecture and content refinement
 Restructured complex financial retirement guidance into clear, scannable pathways for participants at different career stages.
 
+<figure class="case-figure">
+  <a href="/assets/images/projects/tsp-move-money.png" target="_blank" rel="noopener">
+    <img src="/assets/images/projects/tsp-move-money-preview.png" alt="Redesigned “Move money into the TSP” page with a short summary, then a green callout listing what the TSP will accept and a red callout listing what it will not." loading="lazy">
+    <span class="visually-hidden">(opens full size in a new tab)</span>
+  </a>
+  <figcaption>The redesigned "Move money into the TSP" page leads with a plain-language summary and clear "will accept" and "will not accept" callouts.</figcaption>
+</figure>
+
 ### Accessible component design
-Applied front-end design standards to ensure responsive layouts, clear visual focus states, readable typography, and seamless mobile usability.  
+Applied front-end design standards to ensure responsive layouts, clear visual focus states, readable typography, and seamless mobile usability.
+
+<figure class="case-figure narrow">
+  <a href="/assets/images/projects/tsp-compare-funds.png" target="_blank" rel="noopener">
+    <img src="/assets/images/projects/tsp-compare-funds-preview.png" alt="Fund comparison table with checkboxes to pick up to three funds, comparing the C, S, and I funds by objective, returns over several time periods, risk, and expense ratio." loading="lazy">
+    <span class="visually-hidden">(opens full size in a new tab)</span>
+  </a>
+  <figcaption>A fund comparison component: pick up to three funds and compare objective, returns, risk, and expenses in one table.</figcaption>
+</figure>  
 
 
 ## Leadership and process
